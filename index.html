@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Lingkungan Sehat</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ================= HALAMAN LOGIN ================= -->
+<div class="container" id="loginPage">
+    <div class="ornament">🌳 🌲 🌿</div>
+
+    <h1 class="title green">
+        LINGKUNGAN SEHAT<br>
+        CERMINAN HATI
+    </h1>
+
+    <input type="text" id="username" placeholder="Username">
+    <input type="password" id="password" placeholder="Password">
+
+    <button onclick="login()">Login</button>
+
+    <div class="ornament">🌿 🌲 🌳</div>
+</div>
+
+<!-- ================= HALAMAN UTAMA ================= -->
+<div class="container hidden" id="homePage">
+    <h1 class="title">Klasifikasi Lingkungan</h1>
+
+    <!-- GAMBAR LINGKUNGAN KOTOR (UPLOAD & DITAMPILKAN) -->
+    <h3 class="subtitle">Contoh Lingkungan Kotor</h3>
+    <input type="file" accept="image/*" onchange="previewImage(event)">
+    <img id="preview" class="environment-image">
+
+    <p class="description">
+        Lingkungan kotor dapat menimbulkan berbagai dampak negatif, seperti
+        pencemaran air dan tanah, penyebaran penyakit, serta menurunnya kualitas
+        hidup masyarakat. Dengan pendekatan
+        <b>klasifikasi lingkungan berbasis Artificial Intelligence (AI)</b>,
+        kondisi lingkungan kotor dapat diidentifikasi lebih cepat sehingga
+        penggunaan alat kebersihan dapat dilakukan secara tepat dan efektif.
+        Edukasi sosial ini bertujuan untuk meningkatkan kesadaran masyarakat
+        akan pentingnya menjaga kebersihan lingkungan.
+    </p>
+
+    <!-- GAMBAR LINGKUNGAN SEHAT -->
+    <h3 class="subtitle">Contoh Lingkungan Sehat</h3>
+    <img src="https://via.placeholder.com/420x240?text=Lingkungan+Sehat"
+         alt="Lingkungan Sehat"
+         class="environment-image">
+
+    <p class="description">
+        Lingkungan yang bersih dan sehat memberikan dampak positif bagi kesehatan,
+        kenyamanan, dan keberlanjutan alam. Melalui edukasi sosial dan pemanfaatan
+        alat kebersihan, masyarakat diajak untuk berperan aktif dalam menciptakan
+        lingkungan yang sehat sebagai cerminan kepedulian dan tanggung jawab
+        bersama.
+    </p>
+
+    <button class="logout" onclick="logout()">Logout</button>
+</div>
+
+<!-- ================= HALAMAN LOGOUT ================= -->
+<div class="container hidden" id="logoutPage">
+    <h1 class="title">Anda Telah Logout</h1>
+    <p class="description">
+        Terima kasih telah mendukung gerakan peduli lingkungan 🌱
+    </p>
+    <button onclick="backToLogin()">Login Kembali</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
